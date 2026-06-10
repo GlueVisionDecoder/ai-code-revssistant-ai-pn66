@@ -1,4 +1,4 @@
-# 
+# Inteligente AI Code Review Assistant plugins. Con redes neuronales y IA generativa — optimizado para el máximo rendimiento.
 
 
 
